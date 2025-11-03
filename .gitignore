@@ -1,0 +1,14 @@
+# python build
+build
+dist
+*.egg-info
+
+# Random tex files
+*.tex
+*.pdf
+*.bib
+*.out
+*.aux
+*.log
+*.spl
+*.cls
